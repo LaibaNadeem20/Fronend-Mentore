@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+       <!-- Bootstrap CSS -->
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+       <!-- Bootstrap Icons -->
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+       <!-- Slick Carousel CSS -->
+       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+
+       <!-- Font Awesome Free -->
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+       <!-- Google Font -->
+       <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+
+       <!-- Your Custom CSS -->
+       <link rel="stylesheet" href="index.css">
+
+    </head>
+
+    <body>
+       <header>
+        <!-- Navbar -->
+     <div class="nav-bar  ">
+    
+    <!-- Hamburger Toggle -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <i class="bi bi-list"></i>
+    </button>
+
+    <!-- Desktop Logo -->
+    <div class="logo-nav">
+  <img src="https://www.frontendmentor.io/_next/image?url=%2Fstatic%2Fimages%2Flogo-desktop.svg&w=640&q=75" alt="logo" height="40" />
+</div>
+
+    <!-- Mobile Logo -->
+    <div class="nav-mbl-logo">
+      <img src="https://www.frontendmentor.io/_next/image?url=%2Fstatic%2Fimages%2Flogo-mobile.svg&w=64&q=75" alt="mobile-logo" height="35" />
+    </div>
+
+    <!-- GitHub Login Mobile -->
+    <!-- Mobile GitHub Login -->
+<div class="login-mbl">
+  <a class="login-btn" href="#">
+    Log in <span class="hide-sm">with GitHub</span>
+    <i class="bi bi-github"></i>
+  </a>
+</div>
+
+
+<!-- Desktop Navigation -->
+<div class="desktop-navigation">
+  <ul class="nav-bar-list">
+    <li class="nav-item dropdown">
+      <a class="nav-link" href="#" role="button">Explore <i class="bi bi-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#"><i class="fa-solid fa-route"></i> Learning Paths</a></li>
+        <hr class="divider" />
+        <li><a class="dropdown-item" href="#"><i class="fa-solid fa-laptop-code"></i> Challenges</a></li>
+        <hr class="divider" />
+        <li><a class="dropdown-item" href="#"><i class="fa-solid fa-code"></i> Solutions</a></li>
+        <hr class="divider" />
+        <li><a class="dropdown-item" href="#"><i class="fa-solid fa-newspaper"></i> Articles</a></li>
+      </ul>
+    </li>
+
+    <li class="nav-item dropdown">
+      <a class="nav-link" href="#" role="button">For Companies <i class="bi bi-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#"><i class="fa-solid fa-building"></i> Hire Developers</a></li>
+        <hr class="divider" />
+        <li><a class="dropdown-item" href="#"><i class="fa-solid fa-briefcase"></i> Post a Challenge</a></li>
+      </ul>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link">Unlock <span class="badge-pro">Pro</span></a>
+    </li>
+
+    <li class="nav-item">
+      <a class="login-btn" href="#">
+        Log in <span class="hide-sm">with GitHub</span>
+        <i class="bi bi-github"></i>
+      </a>
+    </li>
+  </ul>
+</div>
+
+  </div>
+
+  <!-- Sidebar (Mobile) -->
+  <div class="mobile-sidebar " id="sidebar" >
+    <ul class="nav flex-column">
+      
+      <!-- Explore Section -->
+      <li class="nav-item">
+        <span class="section-title">Explore</span>
+        <hr class="divider" />
+        <ul class="menu-list ps-0">
+          <li>
+            <a href="#"><i class="fa-solid fa-route"></i> Learning Paths</a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-solid fa-laptop-code"></i> Challenges</a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-solid fa-code"></i> Solutions</a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-solid fa-newspaper"></i> Articles</a>
+          </li>
+        </ul>
+      </li>
+      <hr class="divider" />
+
+      <!-- For Companies -->
+      <li class="nav-item">
+        <span class="section-title">For Companies</span>
+        <hr class="divider" />
+        <ul class="menu-list ps-0">
+          <li>
+            <a href="#"><i class="fa-solid fa-building"></i> Hire Developers</a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-solid fa-briefcase"></i> Post a Challenge</a>
+          </li>
+        </ul>
+      </li>
+      <hr class="divider" />
+
+      <!-- Unlock Pro -->
+      <li class="nav-item">
+        <a href="#" class="unlock-link">
+          <i class="fa-solid fa-lock"></i> Unlock 
+          <span class="pro-badge">PRO</span>
+        </a>
+      </li>
+      <hr class="divider" />
+    </ul>
+  </div>
+        
+       </header>
+        <main>
+         <!-- 1st portion -->
+          
+            <div class="hero-wrapper">
+  <div class="hero-background bg-custom-pattern"></div>
+
+  <div class="hero-main">
+    <div class="hero-td">
+      <!-- Text on Left -->
+      <div class="hero-text">
+        <h2 class="hero-heading">Improve your coding skills by building realistic projects</h2>
+        <p class="hero-description">
+          Our professionally designed challenges help you gain hands-on experience writing HTML, CSS, and JavaScript. We create the designs so you can focus on the code and see your skills skyrocket!
+        </p>
+
+        <a href="https://github.com/login/oauth/authorize?client_id=f71675ff0aff88252d33&amp;scope=user:email"
+           class="login-btn">
+          Log in <span class="login-span">with GitHub</span>
+          <i class="bi bi-github"></i>
+        </a>
+
+        <div class="hero-community">
+          <img src="./img/home-community-avatars.webp" alt="Community avatars" class="community-img" />
+          <p>
+            Join <span class="highlighted-number">1,049,839</span> developers building projects, reviewing code, and helping each other improve.
+          </p>
+        </div>
+      </div>
+
+      <!-- Image on Right -->
+      <div class="hero-left">
+        <img src="./img/home-hero.webp" alt="Hero Image" class="hero-image" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</div>
+
+          
+          <!-- 2nd portion -->
+          <div id="testimonial-section" class="main-fiill px-5 py-5 testimonial-section"></div>
+
+        <!-- 3rd portion -->
+  <div id="featured-section" class=" py-5 px-4"></div>
+        <!-- 4th portion -->
+        <div class="benefits-section">
+  <div class="benefits-container">
+    
+    <!-- Benefit Item 1 -->
+    <div class="benefit-item">
+      <div class="benefit-image">
+        <img src="./img/home-benefit-1.webp" alt="Benefit 1" />
+      </div>
+      <div class="benefit-content">
+        <div class="benefit-icon">😈</div>
+        <h3 class="benefit-title">Escape tutorial hell</h3>
+        <p class="benefit-description">
+          Add projects to your learning journey and put your knowledge to the test.
+          The real learning happens when you start solving real-world problems yourself.
+        </p>
+      </div>
+    </div>
+
+    <!-- Benefit Item 2 (Reversed) -->
+    <div class="benefit-item reversed">
+      <div class="benefit-image">
+        <img src="./img/home-benefit-2.webp" alt="Benefit 2" />
+      </div>
+      <div class="benefit-content">
+        <div class="benefit-icon">🤩</div>
+        <h3 class="benefit-title">Build portfolio-worthy projects</h3>
+        <p class="benefit-description">
+          Design is hard. We take care of the project ideas and design so you can focus on the coding.
+          You’ll end up with an incredible portfolio of stunning projects!
+        </p>
+      </div>
+    </div>
+
+    <!-- Benefit Item 3 -->
+    <div class="benefit-item">
+      <div class="benefit-image">
+        <img src="./img/home-benefit-3.webp" alt="Benefit 3" />
+      </div>
+      <div class="benefit-content">
+        <div class="benefit-icon">🚀</div>
+        <h3 class="benefit-title">Banish impostor syndrome</h3>
+        <p class="benefit-description">
+          We’ve all felt out of our depth before. Getting hands-on experience is an incredible
+          way to build confidence, refine your workflow, and supercharge your learning.
+        </p>
+      </div>
+    </div>
+
+    <!-- Benefit Item 4 (Reversed) -->
+    <div class="benefit-item reversed">
+      <div class="benefit-image">
+        <img src="./img/home-benefit-4.webp" alt="Benefit 4" />
+      </div>
+      <div class="benefit-content">
+        <div class="benefit-icon">🛠️</div>
+        <h3 class="benefit-title">Practice new tools</h3>
+        <p class="benefit-description">
+          The front-end landscape changes constantly. Our design-led challenges let you pick your
+          tools to help you adapt, experiment, and keep up with the latest trends.
+        </p>
+      </div>
+    </div>
+
+    <!-- Benefit Item 5 -->
+    <div class="benefit-item">
+      <div class="benefit-image">
+        <img src="./img/home-benefit-5.webp" alt="Benefit 5" />
+      </div>
+      <div class="benefit-content">
+        <div class="benefit-icon">🤝</div>
+        <h3 class="benefit-title">Create job opportunities</h3>
+        <p class="benefit-description">
+          We have a <a href="#" class="benefit-link">Hiring Platform</a>
+          that runs alongside this platform. Just by building projects and engaging with the community,
+          you could open up job opportunities!
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+        <!-- 5th portion -->
+         
+<div class="work-wrapper ">
+    <div class="how-it-works">
+      <div class="work-main row ">
+        <!-- Right Image Area -->
+        <div class=" col">
+          <div class="image-stack">
+            <img src="./img/home-how-it-works-1.webp" class="active" data-step="1" alt="Step 1" />
+            <img src="./img/home-how-it-works-2.webp" data-step="2" alt="Step 2" />
+            <img src="./img/home-how-it-works-3.webp" data-step="3" alt="Step 3" />
+            <img src="./img/home-how-it-works-4.webp" data-step="4" alt="Step 4" />
+          </div>
+        </div>
+
+        <!-- Left Accordion Steps -->
+        <div class="work-left col ">
+          <h2 class="work-heading ">How it works</h2>
+          <div class="accordion container" id="howItWorksAccordion">
+            <!-- Step 1 -->
+            <div class="accordion-item active " data-step="1">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#step1" aria-expanded="true">
+                  <div class="step-circle">1</div>
+                  Choose your challenge
+                </button>
+              </h2>
+              <div id="step1" class="accordion-collapse collapse show" data-bs-parent="#howItWorksAccordion">
+                <div class="accordion-body">
+                  Browse our collection of professionally designed projects. Pick one that suits the level you’re currently at.
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="accordion-item " data-step="2">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed " type="button" data-bs-toggle="collapse" data-bs-target="#step2">
+                  <div class="step-circle ">2</div>
+                  Code the design
+                </button>
+              </h2>
+              <div id="step2" class="accordion-collapse collapse" data-bs-parent="#howItWorksAccordion">
+                <div class="accordion-body">
+                  Each project comes with all files included. This means you can focus on coding the project using the design as a reference.
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="accordion-item " data-step="3">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed r" type="button" data-bs-toggle="collapse" data-bs-target="#step3">
+                  <div class="step-circle ">3</div>
+                  Submit your solution
+                </button>
+              </h2>
+              <div id="step3" class="accordion-collapse collapse" data-bs-parent="#howItWorksAccordion">
+                <div class="accordion-body">
+                  Get feedback from the community about your code and see how close you got to the design.
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="accordion-item " data-step="4">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed " type="button" data-bs-toggle="collapse" data-bs-target="#step4">
+                  <div class="step-circle ">4</div>
+                  Give others feedback
+                </button>
+              </h2>
+              <div id="step4" class="accordion-collapse collapse" data-bs-parent="#howItWorksAccordion">
+                <div class="accordion-body">
+                  Reviewing other people’s code is a vital part of being a developer. Practice giving code reviews and help others improve.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+        <!-- 6th portion -->
+         <div class="subscrobtion">
+          <div class="subscription-text">
+            <h2 >
+              Take your skills to the next level <br> with our <span>Pro</span> subscription
+            </h2>
+            <p>Step into the shoes of a professional developer and build projects in <br> the most realistic way possible. Our Pro subscription will help you <br> prepare for life as a professional developer.</p>
+          </div>
+
+          <div class="main-fiill  testimonial-sections ">
+            <div class=" testimonial-wrapper" >
+             
+          
+              <div class=" flex-xl-row  testimonial-container">
+                
+                <!-- Testimonial 1 -->
+                <div class="flex-column  testimonial-card">
+                  <i class="fa-brands fa-figma subscription-icon "></i>
+                  <h2>Access each challenge’s design file</h2>
+                  <p class=" testimonial-text ">
+                    I highly recommend Frontend Mentor. Skip the search for project ideas and dive into ready-made challenges that help you level up as a developer.
+                  </p>
+              
+                </div>
+          
+                <!-- Testimonial 2 -->
+                <div class=" flex-column  testimonial-card">
+                  <i class="fa-regular fa-star-half-stroke subscription-icon"></i>
+
+                  <h2>Tackle our premium challenges</h2>
+                  <p class=" testimonial-text">
+                    Frontend Mentor is a win-win. You can sharpen your skills building websites and add finished projects to your portfolio to help land a job!
+                  </p>
+          
+                 
+                </div>
+              </div>
+            </div>
+          </div>
+         <!-- Wrapper to center the button -->
+         <div class="subscription-button ">
+          <a href=""
+             class="btn btn-danger "
+             style="min-width: 240px; font-size: 1rem;">
+            Learn About Pro
+          </a>
+        </div>
+        
+
+         </div>
+     
+   <!-- 7th portion -->
+
+       <div class="little-community-section">
+  <div class="container little-communiity-section">
+    <h2 class="little-community-title">A little <span class="little-community-heart">❤️</span> from our community</h2>
+
+    <div class="little-community-arrows mb-4">
+      <button class="little-community-arrow little-community-prev" disabled><i class="bi bi-arrow-left"></i></button>
+      <button class="little-community-arrow little-community-next active"><i class="bi bi-arrow-right"></i></button>
+    </div>
+
+   <div class="little-community-slider row"></div>
+
+  </div>
+       </div>
+
+         <!--8 faqs section -->
+         <div id="faq-section"></div>
+
+
+        <!-- 9th section -->
+         <div class="building-wrapper">
+          <div class="building-container">
+            <h1>Join 1,049,960 people building <br> portfolio-worthy projects</h1>
+            <p>Our highly supportive, positive community is here to help you improve your skills. <br> We all try to help each other out wherever possible.  We’d love to welcome you to <br> our community!</p>
+            <a href="">Login With Github <i class="bi bi-github"></i></a>
+           </div>
+            
+         </div>
+
+         <!-- 10 portion -->
+        <div class="talent">
+  <div class="talent-container">
+    <div class="talent-text">
+      <h2>Are you looking to hire talented,<br>passionate developers?</h2>
+      <p>Our Hiring Platform helps you connect with our diverse community of talented early-career developers. Stop wading through hundreds of resumes and get chatting to skilled developers in minutes.</p>
+      <a href="#">Start Hiring Developers</a>
+    </div>
+    <div class="talent-img ">
+      <img  src="https://www.frontendmentor.io/_next/image?url=%2Fstatic%2Fimages%2Fhome-hiring.webp&w=2048&q=100" alt="Hiring Developers">
+    </div>
+  </div>
+</div>
+
+
+        </main>
+        <!-- footer portion -->
+     <footer class="footer">
+  <div class="footer-top">
+    <div class="footer-top-inner">
+      <!-- Logo -->
+      <a href="/" class="footer-logo">
+        <img src="https://www.frontendmentor.io/_next/image?url=%2Fstatic%2Fimages%2Flogo-desktop.svg&w=640&q=75" 
+             alt="Frontend Mentor logo" width="196" height="28" loading="lazy" />
+      </a>
+
+      <!-- Social Icons -->
+      <div class="footer-socials">
+        <a aria-label="Join our Discord server" href=""><i class="fab fa-discord"></i></a>
+        <a aria-label="Visit our X page" href=""><i class="fab fa-x-twitter"></i></a>
+        <a aria-label="Visit our LinkedIn page" href=""><i class="fab fa-linkedin"></i></a>
+        <a aria-label="Visit our Facebook page" href=""><i class="fab fa-facebook"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-middle">
+    <div class="footer-middle-inner">
+      <!-- Subscribe Form -->
+      <div class="footer-subscribe">
+        <p>
+          <strong class="footer-subscribe-title">Stay up to date</strong>
+          with new challenges, featured solutions, selected articles, and our latest news
+        </p>
+        <form class="footer-form" novalidate>
+          <input type="email" placeholder="email@example.com" class="footer-input" />
+          <button type="submit" class="footer-button">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- Footer Links -->
+      <div class="footer-links">
+        <!-- Column 1 -->
+        <div class="footer-column">
+          <h6>Frontend Mentor</h6>
+          <ul>
+            <li><a href="/pro">Unlock Pro</a></li>
+            <li><a href="/contact">Contact us</a></li>
+            <li><a href="/faq">FAQs</a></li>
+            <li><a href="/become-a-partner">Become a partner</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-column">
+          <h6>Explore</h6>
+          <ul>
+            <li><a href="/learning-paths">Learning paths</a></li>
+            <li><a href="/challenges">Challenges</a></li>
+            <li><a href="/solutions">Solutions</a></li>
+            <li><a href="/articles">Articles</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-column">
+          <h6>Community</h6>
+          <ul>
+            <li><a href="/community">Discord</a></li>
+            <li><a href="">Guidelines</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-column">
+          <h6>For companies</h6>
+          <ul>
+            <li><a href="">Hire developers</a></li>
+            <li><a href="">Train developers</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <span>© Frontend Mentor 2019 - 2025</span>
+      <ul>
+        <li><a href="">Terms</a></li>
+        <li><a href="">Cookie Policy</a></li>
+        <li><a href="">Privacy Policy</a></li>
+        <li><a href="#">License</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+        <!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Bootstrap Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Slick Carousel -->
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+<!-- Your JS file where .slick() is called -->
+<script src="index.js"></script>
+
+      
+    </body>
+</html>
+

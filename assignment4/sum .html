@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bootstrap Testimonial Slider</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Slick CSS -->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f2f5f7;
+    }
+
+    .community-section {
+      background-color: #f2f5f7;
+      padding: 60px 20px;
+    }
+
+    .section-title {
+      text-align: start;
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .heart {
+      background: linear-gradient(to right, #ff5f6d, #ffc371);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .slider-nav-arrows {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .arrow {
+      background: white;
+      border: none;
+      border-radius: 50%;
+      padding: 12px;
+      font-size: 28px;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+      color: #ccc;
+    }
+
+    .arrow.active {
+      background: #007bff;
+      color: white;
+    }
+
+    .arrow:disabled {
+      cursor: not-allowed;
+    }
+
+    .testimonial-slider .slick-slide {
+      padding: 0 15px;
+      box-sizing: border-box;
+      
+    }
+
+    .testimonial-slider {
+      margin: 0 -15px;
+    }
+
+    .testimonial-card {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      height: 100%;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 450px;
+    }
+
+    .testimonial-text {
+      font-size: 1rem;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-user {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .user-img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .testimonial-user h4 {
+      margin: 0;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+
+    .testimonial-user p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    @media (max-width: 768px) {
+      .slider-nav-arrows {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<section class="community-section">
+  <div class="container">
+    <h2 class="section-title">A little <span class="heart">❤️</span> from our community</h2>
+
+    <!-- Arrows -->
+    <div class="slider-nav-arrows mb-4">
+      <button class="arrow prev" disabled><i class="bi bi-arrow-left"></i></button>
+      <button class="arrow next active"><i class="bi bi-arrow-right"></i></button>
+    </div>
+
+    <!-- Testimonial Slider -->
+    <div class="testimonial-slider row">
+      <div class="col testimonial-slide">
+        <div class="testimonial-card">
+          <p class="testimonial-text">This platform provides everything developers need to improve their skills. The community is great, and the challenges keep me motivated, instill accountability through regular submissions, and allow me to build a professional portfolio by showcasing diverse projects.</p>
+          <div class="testimonial-user">
+            <img class="user-img" src="https://i.pravatar.cc/50?img=11" alt="Francesca">
+            <div>
+              <h4>Francesca</h4>
+              <p>@frrann</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col testimonial-slide">
+        <div class="testimonial-card">
+          <p class="testimonial-text">Frontend Mentor eliminated the hurdle of sourcing designs, letting me focus on development. Their professional projects, especially in the Pro subscription, challenge me to create complex, multi-page websites. With a supportive community and feedback from advanced programmers, my skills have been elevated to new heights.</p>
+          <div class="testimonial-user">
+            <img class="user-img" src="https://i.pravatar.cc/50?img=21" alt="Alfie">
+            <div>
+              <h4>Alfie</h4>
+              <p>@alfiemitchell123</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col testimonial-slide">
+        <div class="testimonial-card">
+          <p class="testimonial-text">Frontend Mentor transformed me from a newbie to a professional developer, enabling me to create flawless, responsive, accessible websites. It’s a superb platform for feedback with a supportive community backing your growth. Through it, I evolved from a frontend to a full-stack developer.</p>
+          <div class="testimonial-user">
+            <img class="user-img" src="https://i.pravatar.cc/50?img=31" alt="Hikmah">
+            <div>
+              <h4>Hikmah</h4>
+              <p>@Hikmahx</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col testimonial-slide">
+        <div class="testimonial-card">
+          <p class="testimonial-text">Frontend Mentor has helped tremendously. Working on the newbie challenges really helped me get better at building layouts. Also, it increased my JavaScript skills. Working with APIs, DOM manipulation, and so on greatly increased my knowledge. Would totally recommend it.</p>
+          <div class="testimonial-user">
+            <img class="user-img" src="https://i.pravatar.cc/50?img=45" alt="Sophie">
+            <div>
+              <h4>Sophie</h4>
+              <p>@sophiecode</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col testimonial-slide">
+        <div class="testimonial-card">
+          <p class="testimonial-text">After completing a software bootcamp, Frontend Mentor let me build real-world projects, strengthening my developer skills. I wouldn’t be where I am today without it.</p>
+          <div class="testimonial-user">
+            <img class="user-img" src="https://i.pravatar.cc/50?img=29" alt="Mike">
+            <div>
+              <h4>Mike</h4>
+              <p>@mike_dev</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col testimonial-slide">
+        <div class="testimonial-card">
+          <p class="testimonial-text">As a backend developer, I sought to improve my frontend skills. Frontend Mentor provided beautifully designed challenges, allowing me to progress from simple components to advanced responsive web pages. Enough can’t be said about the community members. Their feedback has been invaluable in my journey to becoming a better developer.</p>
+          <div class="testimonial-user">
+            <img class="user-img" src="https://i.pravatar.cc/50?img=29" alt="Mike">
+            <div>
+              <h4>Mike</h4>
+              <p>@mike_dev</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col testimonial-slide">
+        <div class="testimonial-card">
+          <p class="testimonial-text">As a backend developer, I sought to improve my frontend skills. Frontend Mentor provided beautifully designed challenges, allowing me to progress from simple components to advanced responsive web pages. Enough can’t be said about the community members. Their feedback has been invaluable in my journey to becoming a better developer.</p>
+          <div class="testimonial-user">
+            <img class="user-img" src="https://i.pravatar.cc/50?img=29" alt="Mike">
+            <div>
+              <h4>Mike</h4>
+              <p>@mike_dev</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col testimonial-slide">
+        <div class="testimonial-card">
+          <p class="testimonial-text">As a backend developer, I sought to improve my frontend skills. Frontend Mentor provided beautifully designed challenges, allowing me to progress from simple components to advanced responsive web pages. Enough can’t be said about the community members. Their feedback has been invaluable in my journey to becoming a better developer.</p>
+          <div class="testimonial-user">
+            <img class="user-img" src="https://i.pravatar.cc/50?img=29" alt="Mike">
+            <div>
+              <h4>Mike</h4>
+              <p>@mike_dev</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- JS Links -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+<script>
+  $(document).ready(function(){
+    let slideCount = 0;
+    const maxSlides = 8;
+
+    const $slider = $('.testimonial-slider');
+    const $prev = $('.prev');
+    const $next = $('.next');
+
+    $slider.slick({
+      slidesToShow: 3,
+      arrows: false,
+      infinite: false,
+      responsive: [
+        { breakpoint: 992, settings: { slidesToShow: 2 } },
+        { breakpoint: 576, settings: { slidesToShow: 1 } }
+      ]
+    });
+
+    function updateArrows() {
+      if (slideCount === 0) {
+        $prev.prop('disabled', true).removeClass('active');
+        $next.prop('disabled', false).addClass('active');
+      } else if (slideCount >= maxSlides) {
+        $next.prop('disabled', true).removeClass('active');
+        $prev.prop('disabled', false).addClass('active');
+      } else {
+        $prev.prop('disabled', false).addClass('active');
+        $next.prop('disabled', false).addClass('active');
+      }
+    }
+
+    $next.on('click', function () {
+      if (slideCount < maxSlides) {
+        $slider.slick('slickNext');
+        slideCount++;
+        updateArrows();
+      }
+    });
+
+    $prev.on('click', function () {
+      if (slideCount > 0) {
+        $slider.slick('slickPrev');
+        slideCount--;
+        updateArrows();
+      }
+    });
+
+    updateArrows();
+  });
+</script>
+
+</body>
+</html>  change the all cllass anme name with the little-community and their family and change all the class names
